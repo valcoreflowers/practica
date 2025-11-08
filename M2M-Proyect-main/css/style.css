@@ -1,0 +1,214 @@
+.sidebar {
+    /* opcional: transición suave */
+    transition: width .2s ease, padding .2s ease;
+}
+
+.sidebar .nav-link.active {
+    background-color: rgba(255, 255, 255, .15);
+}
+
+@media (max-width: 991.98px) {
+    .sidebar {
+        width: 100%;
+    }
+}
+
+/* Colapsar sidebar en desktop y expandir main */
+@media (min-width: 992px) {
+    body.sidebar-collapsed .sidebar {
+        width: 0 !important;
+        min-width: 0 !important;
+        overflow: hidden !important;
+        padding: 0 !important;
+        border: 0 !important;
+    }
+
+    body.sidebar-collapsed .layout-main.col-lg-10 {
+        flex: 0 0 100% !important;
+        max-width: 100% !important;
+    }
+}
+
+/* Personalización de Notyf */
+.notyf__toast {
+    border-radius: 8px !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+    min-width: 350px !important;
+    max-width: 500px !important;
+}
+
+.notyf__message {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+    font-size: 14px !important;
+    line-height: 1.4 !important;
+    font-weight: 500 !important;
+    text-align: center !important;
+}
+
+/* Posición centrada */
+.notyf {
+    position: fixed !important;
+    top: 100px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    z-index: 9999 !important;
+}
+
+/* Icono más grande y centrado */
+.notyf__icon {
+    font-size: 20px !important;
+    margin-right: 10px !important;
+}
+
+
+/* Estilos para el árbol de categorías */
+.tree-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.tree-list ul {
+    list-style: none;
+    padding-left: 20px;
+    margin-left: 10px;
+    border-left: 1px dashed #dee2e6;
+}
+
+.tree-item {
+    margin: 5px 0;
+}
+
+.tree-node {
+    display: flex;
+    align-items: center;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.tree-node:hover {
+    background-color: #f8f9fa;
+}
+
+.tree-node.selected {
+    background-color: #e3f2fd;
+    border: 1px solid #2196f3;
+}
+
+.tree-toggle {
+    width: 20px;
+    text-align: center;
+    margin-right: 8px;
+    cursor: pointer;
+    color: #6c757d;
+}
+
+.tree-toggle.has-children:hover {
+    color: #0d6efd;
+}
+
+.tree-label {
+    flex: 1;
+    font-weight: 500;
+}
+
+.tree-actions {
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    margin-left: 10px;
+}
+
+.tree-node:hover .tree-actions {
+    opacity: 1;
+}
+
+.tree-actions .btn {
+    margin-left: 4px;
+    border: none;
+    background: transparent;
+}
+
+.tree-actions .btn:hover {
+    background-color: #e9ecef;
+}
+
+/* Animaciones para el árbol */
+.tree-list ul {
+    transition: all 0.3s ease;
+}
+
+.tree-item[style*="display: none"] {
+    display: none !important;
+}
+
+
+
+.step-indicator {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #e9ecef;
+    color: #6c757d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    transition: all 0.3s;
+}
+
+.step-indicator.active {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.structure-item {
+    margin-bottom: 0.25rem;
+}
+
+.structure-checkbox {
+    margin-right: 0.5rem;
+}
+
+.structure-label {
+    cursor: pointer;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.25rem;
+    transition: background-color 0.2s;
+}
+
+.structure-label:hover {
+    background-color: #f8f9fa;
+}
+
+.structure-toggle {
+    cursor: pointer;
+    color: #6c757d;
+    margin-right: 0.5rem;
+    width: 20px;
+    text-align: center;
+}
+
+.structure-children {
+    margin-left: 1.5rem;
+    border-left: 2px solid #e9ecef;
+    padding-left: 1rem;
+}
+
+.structure-item.level-1 .structure-label {
+    font-weight: 600;
+    color: #0d6efd;
+}
+
+.structure-item.level-2 .structure-label {
+    font-weight: 500;
+    color: #198754;
+}
+
+.structure-item.level-3 .structure-label {
+    color: #fd7e14;
+}
+
+.structure-item.level-4 .structure-label {
+    color: #6f42c1;
+}
